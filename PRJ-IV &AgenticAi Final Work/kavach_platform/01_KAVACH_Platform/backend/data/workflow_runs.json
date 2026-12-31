@@ -1,0 +1,177 @@
+[
+  {
+    "id": "0594501c-0fb8-47bc-ae05-316a2525696d",
+    "workflow_id": "0594501c-0fb8-47bc-ae05-316a2525696d",
+    "timestamp": "2026-11-21 06:45:08 UTC",
+    "request_text": "Improve user authentication system",
+    "final_stage": "COMPLETE",
+    "stage": "COMPLETE",
+    "verdict": "ALLOWED",
+    "plan": [
+      "Understand the request and identify its scope",
+      "Retrieve relevant repository context for this request (general search)",
+      "Retrieve grounding evidence from the repository (RAG)",
+      "Run security/policy checks on the request and any retrieved context"
+    ],
+    "retrieved_context": [],
+    "security_findings": [],
+    "generation_result": {
+      "llm_configured": false,
+      "evidence_chunks_used": 0,
+      "prompt": "You are a careful software engineer working inside an existing project.\nUse ONLY the repository evidence below to inform your answer \u2014 do not invent\nlibraries, APIs, or file structures that aren't shown here. If the evidence\nis insufficient to safely implement the request, say so explicitly instead\nof guessing.\n\nREPOSITORY EVIDENCE:\n(No repository evidence was retrieved for this request.)\n\nDEVELOPER REQUEST:\nImprove user authentication system\n\nProvide the code change needed to satisfy this request, consistent with the\nevidence above. Keep the response focused and include a one-line comment\nexplaining any assumption you had to make.\n",
+      "generated_output": "[STUB RESPONSE \u2014 placeholder test mode]\n\nKavach is an enterprise-grade AI DevOps security governance platform built by Dhruv Jain.\n\n```python\ndef authenticated_handler():\n    # Secure handler implementation\n    return True\n```"
+    },
+    "validation_result": {
+      "valid_syntax": true,
+      "error": null,
+      "extracted_code": "def authenticated_handler():\n    # Secure handler implementation\n    return True"
+    },
+    "impact_report": [
+      {
+        "file_path": "a2a/interop_bridge.py",
+        "relevance_score": 0.195,
+        "score_percentage": 20,
+        "reason": "imports/references the most-related file; semantically related to the change description",
+        "impact_tier": "CRITICAL",
+        "significance": "Highest Impact \u2014 Primary Target Component",
+        "score_justification": "Score 0.195 was assigned because this file combines semantic alignment (+0.075) with an explicit AST import link (+0.400 bonus) to the target module.",
+        "breakdown": [
+          "AST Dependency Link (+0.40): Directly imports or references the modified target module. Breaking changes to exported symbols or signatures will fail runtime imports.",
+          "Semantic Alignment (+0.075): Vector embedding similarity (0.10 cosine score) with requested change intent."
+        ],
+        "action_hint": "Review logic for consistency with shared domain assumptions.",
+        "semantic_score": 0.1,
+        "dependency_hit": true,
+        "is_highest_impact": true
+      },
+      {
+        "file_path": "adk/agent.py",
+        "relevance_score": 0.195,
+        "score_percentage": 20,
+        "reason": "imports/references the most-related file; semantically related to the change description",
+        "impact_tier": "MODERATE",
+        "significance": "Moderate Impact \u2014 Shared Business Domain / Semantic Overlap",
+        "score_justification": "Score 0.195 was assigned because this file combines semantic alignment (+0.075) with an explicit AST import link (+0.400 bonus) to the target module.",
+        "breakdown": [
+          "AST Dependency Link (+0.40): Directly imports or references the modified target module. Breaking changes to exported symbols or signatures will fail runtime imports.",
+          "Semantic Alignment (+0.075): Vector embedding similarity (0.10 cosine score) with requested change intent."
+        ],
+        "action_hint": "Review logic for consistency with shared domain assumptions.",
+        "semantic_score": 0.1,
+        "dependency_hit": true,
+        "is_highest_impact": false
+      },
+      {
+        "file_path": "adk/__init__.py",
+        "relevance_score": 0.195,
+        "score_percentage": 20,
+        "reason": "imports/references the most-related file; semantically related to the change description",
+        "impact_tier": "MODERATE",
+        "significance": "Moderate Impact \u2014 Shared Business Domain / Semantic Overlap",
+        "score_justification": "Score 0.195 was assigned because this file combines semantic alignment (+0.075) with an explicit AST import link (+0.400 bonus) to the target module.",
+        "breakdown": [
+          "AST Dependency Link (+0.40): Directly imports or references the modified target module. Breaking changes to exported symbols or signatures will fail runtime imports.",
+          "Semantic Alignment (+0.075): Vector embedding similarity (0.10 cosine score) with requested change intent."
+        ],
+        "action_hint": "Review logic for consistency with shared domain assumptions.",
+        "semantic_score": 0.1,
+        "dependency_hit": true,
+        "is_highest_impact": false
+      },
+      {
+        "file_path": "crew/agents.py",
+        "relevance_score": 0.195,
+        "score_percentage": 20,
+        "reason": "imports/references the most-related file; semantically related to the change description",
+        "impact_tier": "MODERATE",
+        "significance": "Moderate Impact \u2014 Shared Business Domain / Semantic Overlap",
+        "score_justification": "Score 0.195 was assigned because this file combines semantic alignment (+0.075) with an explicit AST import link (+0.400 bonus) to the target module.",
+        "breakdown": [
+          "AST Dependency Link (+0.40): Directly imports or references the modified target module. Breaking changes to exported symbols or signatures will fail runtime imports.",
+          "Semantic Alignment (+0.075): Vector embedding similarity (0.10 cosine score) with requested change intent."
+        ],
+        "action_hint": "Review logic for consistency with shared domain assumptions.",
+        "semantic_score": 0.1,
+        "dependency_hit": true,
+        "is_highest_impact": false
+      },
+      {
+        "file_path": "main.py",
+        "relevance_score": 0.185,
+        "score_percentage": 18,
+        "reason": "imports/references the most-related file; semantically related to the change description",
+        "impact_tier": "MODERATE",
+        "significance": "Moderate Impact \u2014 Shared Business Domain / Semantic Overlap",
+        "score_justification": "Score 0.185 was assigned because this file combines semantic alignment (+0.065) with an explicit AST import link (+0.400 bonus) to the target module.",
+        "breakdown": [
+          "AST Dependency Link (+0.40): Directly imports or references the modified target module. Breaking changes to exported symbols or signatures will fail runtime imports.",
+          "Semantic Alignment (+0.065): Vector embedding similarity (0.09 cosine score) with requested change intent."
+        ],
+        "action_hint": "Review logic for consistency with shared domain assumptions.",
+        "semantic_score": 0.087,
+        "dependency_hit": true,
+        "is_highest_impact": false
+      }
+    ],
+    "policy_decision": {
+      "decision": "ALLOW",
+      "action": "ALLOW",
+      "verdict": "ALLOW",
+      "risk_score": 0.0,
+      "action_risk_classification": "low",
+      "data_findings_count": 0,
+      "highest_severity": "none",
+      "explanation": "No significant sensitive-data or high-risk-action signal detected.",
+      "steganography": {
+        "has_steganography": false,
+        "has_bidi_attack": false,
+        "cleaned_text": "Improve user authentication system",
+        "stripped_characters_count": 0,
+        "threats": [],
+        "threat_count": 0,
+        "risk_score": 0.0
+      },
+      "obfuscation": {
+        "original_text": "Improve user authentication system",
+        "is_obfuscated": false,
+        "detected_encodings": [],
+        "decloaked_texts": [],
+        "unified_normalized_text": "Improve user authentication system",
+        "obfuscation_risk_score": 0.0,
+        "details": []
+      },
+      "ssrf": {
+        "is_ssrf_threat": false,
+        "threat_count": 0,
+        "threats": [],
+        "risk_score": 0.0,
+        "explanation": "No SSRF or cloud metadata access detected."
+      },
+      "prompt_safety": {
+        "is_safe": true,
+        "threat_detected": false,
+        "risk_level": "NONE",
+        "threat_count": 0,
+        "threats": [],
+        "sanitized_prompt": "Improve user authentication system",
+        "verdict": "SAFE",
+        "explanation": "Prompt passed adversarial injection screening."
+      },
+      "merkle_root": "1ebec52a1e9843595bd854f217f43bcc3c4966f834d1ed172fd0f41de965ed744c3e4b5d0351f50fd21b3f6e2c44b63bc7b78f47ce947343b8ae4435859cbb23",
+      "mitre_atlas": [],
+      "owasp_llm": []
+    },
+    "redacted_request_text": "Improve user authentication system",
+    "history": [
+      "WorkflowStage.REQUEST_RECEIVED -> WorkflowStage.PLANNING",
+      "WorkflowStage.PLANNING -> WorkflowStage.CONTEXT_RETRIEVAL",
+      "WorkflowStage.CONTEXT_RETRIEVAL -> WorkflowStage.SECURITY_CHECK",
+      "WorkflowStage.SECURITY_CHECK -> WorkflowStage.IMPACT_ANALYSIS",
+      "WorkflowStage.IMPACT_ANALYSIS -> WorkflowStage.GENERATION",
+      "WorkflowStage.GENERATION -> WorkflowStage.COMPLETE (workflow completed: planning + RAG + impact analysis + generation + security + validation)"
+    ],
+    "duration_ms": 11968.11,
+    "run_type": "workflow",
+    "metadata": {}
+  }
+]

@@ -1,0 +1,261 @@
+[
+  {
+    "timestamp": "2026-12-29T12:07:48Z",
+    "date": "2026-12-29",
+    "samples_matched": "5/5",
+    "latency_ms": 0.3606,
+    "digest": "03c6c3c4b94e7063"
+  },
+  {
+    "timestamp": "2026-12-28T12:53:18Z",
+    "date": "2026-12-28",
+    "samples_matched": "5/5",
+    "latency_ms": 0.2564,
+    "digest": "4857527080771d83"
+  },
+  {
+    "timestamp": "2026-12-27T10:59:43Z",
+    "date": "2026-12-27",
+    "samples_matched": "5/5",
+    "latency_ms": 0.2038,
+    "digest": "ac9c31565bfa197c"
+  },
+  {
+    "timestamp": "2026-12-26T10:51:51Z",
+    "date": "2026-12-26",
+    "samples_matched": "5/5",
+    "latency_ms": 0.4339,
+    "digest": "5edb3b6de53ad546"
+  },
+  {
+    "timestamp": "2026-12-25T11:24:23Z",
+    "date": "2026-12-25",
+    "samples_matched": "5/5",
+    "latency_ms": 0.2677,
+    "digest": "a087bc371f8a2e64"
+  },
+  {
+    "timestamp": "2026-12-24T11:15:01Z",
+    "date": "2026-12-24",
+    "samples_matched": "5/5",
+    "latency_ms": 0.2986,
+    "digest": "abd2f523fbf94598"
+  },
+  {
+    "timestamp": "2026-12-23T11:16:25Z",
+    "date": "2026-12-23",
+    "samples_matched": "5/5",
+    "latency_ms": 0.3566,
+    "digest": "e1baf6d19d8991a3"
+  },
+  {
+    "timestamp": "2026-12-22T11:10:21Z",
+    "date": "2026-12-22",
+    "samples_matched": "5/5",
+    "latency_ms": 0.3093,
+    "digest": "85f501571138c908"
+  },
+  {
+    "timestamp": "2026-12-21T11:37:22Z",
+    "date": "2026-12-21",
+    "samples_matched": "5/5",
+    "latency_ms": 0.3415,
+    "digest": "f83cb0b5c7dc6579"
+  },
+  {
+    "timestamp": "2026-12-20T09:58:26Z",
+    "date": "2026-12-20",
+    "samples_matched": "5/5",
+    "latency_ms": 0.2491,
+    "digest": "963e2bc47d95f27a"
+  },
+  {
+    "timestamp": "2026-12-19T09:55:06Z",
+    "date": "2026-12-19",
+    "samples_matched": "5/5",
+    "latency_ms": 0.3044,
+    "digest": "736af3c6163f52ad"
+  },
+  {
+    "timestamp": "2026-12-18T10:24:17Z",
+    "date": "2026-12-18",
+    "samples_matched": "5/5",
+    "latency_ms": 0.2711,
+    "digest": "f6bb0e1cb196759d"
+  },
+  {
+    "timestamp": "2026-12-17T10:50:44Z",
+    "date": "2026-12-17",
+    "samples_matched": "5/5",
+    "latency_ms": 0.2752,
+    "digest": "c1e30d93d776ff39"
+  },
+  {
+    "timestamp": "2026-12-16T15:11:36Z",
+    "date": "2026-12-16",
+    "samples_matched": "5/5",
+    "latency_ms": 0.3525,
+    "digest": "e82d92413bc40e9e"
+  },
+  {
+    "timestamp": "2026-12-16T00:07:28Z",
+    "date": "2026-12-16",
+    "latency_ms": 0.3821,
+    "digest": "62e92aceeb3e0392",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-14T20:34:23Z",
+    "date": "2026-12-14",
+    "latency_ms": 0.2926,
+    "digest": "7d932d29b09ee7c8",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-13T18:55:01Z",
+    "date": "2026-12-13",
+    "latency_ms": 0.2517,
+    "digest": "a68d4198b97f6736",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-12T19:23:43Z",
+    "date": "2026-12-12",
+    "latency_ms": 0.3776,
+    "digest": "ad6291018af2bd30",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-11T20:35:50Z",
+    "date": "2026-12-11",
+    "latency_ms": 0.3572,
+    "digest": "35f3487565c2b347",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-10T19:22:38Z",
+    "date": "2026-12-10",
+    "latency_ms": 0.2627,
+    "digest": "d086b806a8d2bdd3",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-09T17:44:01Z",
+    "date": "2026-12-09",
+    "latency_ms": 0.3283,
+    "digest": "1e398f2e58368266",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-08T15:16:58Z",
+    "date": "2026-12-08",
+    "latency_ms": 0.2754,
+    "digest": "1c614b2776377249",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-07T14:52:51Z",
+    "date": "2026-12-07",
+    "latency_ms": 0.2641,
+    "digest": "1252cd61b11c6736",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-06T13:01:24Z",
+    "date": "2026-12-06",
+    "latency_ms": 0.2786,
+    "digest": "59e4116289aff00e",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-05T13:05:25Z",
+    "date": "2026-12-05",
+    "latency_ms": 0.3736,
+    "digest": "1dbccf939646fce6",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-04T05:02:18Z",
+    "date": "2026-12-04",
+    "latency_ms": 0.389,
+    "digest": "10f4668b1cda9dba",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-03T03:34:12Z",
+    "date": "2026-12-03",
+    "latency_ms": 0.4261,
+    "digest": "f2c5fd9521b8bed0",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-12-01T22:22:23Z",
+    "date": "2026-12-01",
+    "latency_ms": 0.2541,
+    "digest": "bd7261079c3e195c",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-30T15:02:11Z",
+    "date": "2026-11-30",
+    "latency_ms": 0.2514,
+    "digest": "92e8bcee572743fa",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-29T13:04:26Z",
+    "date": "2026-11-29",
+    "latency_ms": 0.3777,
+    "digest": "481e6f8bd35dbca2",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-28T12:48:40Z",
+    "date": "2026-11-28",
+    "latency_ms": 0.2816,
+    "digest": "4986503cb05492d2",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-27T13:36:56Z",
+    "date": "2026-11-27",
+    "latency_ms": 0.271,
+    "digest": "401e0ce9796df629",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-26T13:39:57Z",
+    "date": "2026-11-26",
+    "latency_ms": 0.1982,
+    "digest": "666a41f600baab2c",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-25T14:00:14Z",
+    "date": "2026-11-25",
+    "latency_ms": 0.3538,
+    "digest": "3a56e33adb9927fb",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-24T14:39:42Z",
+    "date": "2026-11-24",
+    "latency_ms": 0.3739,
+    "digest": "bf8186fb3151cb29",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-23T14:12:52Z",
+    "date": "2026-11-23",
+    "latency_ms": 0.1982,
+    "digest": "5793133f0dfbce22",
+    "samples_matched": "5/5"
+  },
+  {
+    "timestamp": "2026-11-22T12:22:34Z",
+    "date": "2026-11-22",
+    "latency_ms": 0.3463,
+    "digest": "be131396e7002287",
+    "samples_matched": "5/5"
+  }
+]
